@@ -2,7 +2,8 @@
 
 This is not a new version but an extension and benchmarking of **RPIembeddor**, a transformer-based model for RNA–protein interaction (RPI) prediction from frozen RNA and protein foundation-model embeddings.
 
-<img src="figures/rpicomplex_figure_final.png" width="300" align="center"/>
+<img src="figures/rpicomplex_figure_final.png" width="300"/>
+
 *Simplistic representation of an RPI complex, what RPI embeddor tries to classify. Blue-green is the protein, red-orange is the RNA*
 
 
