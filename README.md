@@ -4,7 +4,7 @@ This is not a new version but an extension and benchmarking of **RPIembeddor**, 
 
 <img src="figures/rpicomplex_figure_final.png" width="300"/>
 
-*Simplistic representation of an RPI complex, what RPI embeddor tries to classify. Blue-green is the protein, red-orange is the RNA*
+*Simplistic representation of an RPI complex, what RPI embeddor tries to classify. Blue-green is the protein, red-orange is the RNA.*
 
 
 RPIembeddor was originally developed by [Matus, Dominika; Runge, Frederic; Franke, Jörg K. H.; Gerne, Lars; Uhl, Michael; Hutter, Frank and Backofen, Rolf; from the Machine Learning Lab and the Bioinformatics group of the University of Freiburg, in the paper "RNA-Protein Interaction Classification via Sequence Embeddings"](https://www.biorxiv.org/content/10.1101/2024.11.08.622607v1). 
