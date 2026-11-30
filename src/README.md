@@ -15,4 +15,4 @@ Training scripts for the experiments reported in the thesis are available under:
 src/
 ```
 
-These include experiments on eCLIP2 and RNAInterAct using RNA-disjoint, protein-disjoint, and random data splits, as well as frozen-embedding and one-hot ablations.
+These include experiments on eCLIP and RNAInterAct using RNA-disjoint, protein-disjoint, and random data splits, as well as frozen-embedding and one-hot ablations.
