@@ -4,7 +4,7 @@ The precomputed embeddings are not included in this repository because of their 
 
 [RNAInterAct: link]. [eCLIP dataset: how to obtain / contact]. Embeddings, checkpoints and logs are not included due to size.
 
-The datasets, pretrained embeddings, checkpoints, and experiment logs are not included because of their size and possible redistribution constraints.
+The embeddings and checkpoints are not included because of their size.
 
 Expected directory structure:
 
