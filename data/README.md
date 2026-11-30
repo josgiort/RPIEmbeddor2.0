@@ -11,7 +11,7 @@ data/
 └── embeddings/
 ```
 
-# Explanation:
+### Explanation:
  ```annotations``` folder is meant to contain the unique sequences of the datasets, these are needed to generate embeddings, since the embeddings are computed only on unique sequences.
 
  ```interactions``` folder is meant to contain the datasets. That includes different splits each having their corresponding, training subset, validation subset and test subset.
